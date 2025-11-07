@@ -1,0 +1,56 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+#myheader {
+    background-color: rgb(227, 119, 119);
+    color: rgb(65, 8, 8);
+    padding: 15px;
+    text-align: center;
+    font-size: large;
+
+}
+
+nav a {
+    background-color: rgb(96, 14, 21);
+    color: rgb(152, 230, 168);
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+
+}
+
+nav a:hover {
+    background-color: rgb(173, 170, 201);
+    color: rgb(27, 68, 91);
+
+}
+
+#main {
+
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 100px;
+    padding: 15px;
+    background-color: paleturquoise;
+
+}
+
+#skills ul {
+    list-style-position: inside;
+    display: inline-block;
+    text-align: left;
+    margin-top: 30px;
+    padding: 0px;
+
+}
+
+#bottom {
+    background-color: rgb(96, 14, 21);
+    color: rgb(255, 235, 235);
+    text-align: center;
+
+}
